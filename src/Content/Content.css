@@ -1,0 +1,26 @@
+.hero-section-heading{
+    font-size: 100px;
+    font-weight:900;
+    color: black;
+}
+.hero-section-heading span{
+    display: block;
+}
+.para{
+    color: black;
+    font-size: 25px;
+}
+.para span{
+    display: block;
+}
+body.content{
+    background-color: black;
+    color: white;
+}
+body.dark-mode .content span{
+    background-color: black;
+    color: #fff;
+}
+body.dark-mode .content p {
+  color: #fff;
+}
